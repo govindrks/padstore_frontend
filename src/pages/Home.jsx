@@ -85,7 +85,7 @@ const products = [
 
 const offerCards = [
   {
-    title: "Supercoins Offer",
+    title: "Nari Rewards",
     detail: "Earn 5% back on every pad combo purchase",
   },
   {
@@ -110,8 +110,9 @@ const Home = () => {
           <p className="hero-eyebrow">Health Store Specials</p>
           <h1>Everyday Comfort Essentials</h1>
           <p>
-            Flipkart-style deals on sanitary pads, liners, and monthly bundles
-            with same-day dispatch in major cities.
+            Get the best deals on sanitary pads, liners, and monthly care
+            bundles, delivered quickly with same-day dispatch across major
+            cities.
           </p>
           <button type="button" className="hero-cta">
             Shop Deals

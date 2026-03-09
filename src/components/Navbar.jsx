@@ -17,7 +17,7 @@ const Navbar = () => {
         <Link to="/" className="fk-brand">
           <span className="fk-brand-name">PadStore</span>
           <span className="fk-brand-tag">
-            Explore <strong>Plus</strong>
+            Explore <strong>Premium</strong>
           </span>
         </Link>
 
